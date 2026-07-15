@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://bantuanmu.com/logo-bantuanmu-flat-removebg-preview.png" alt="BantuanMU" width="200" />
+<img src="https://raw.githubusercontent.com/BantuanMU/.github/main/profile/logo-bantuanmu.png" alt="BantuanMU" width="200" />
 
 # BantuanMU
 
